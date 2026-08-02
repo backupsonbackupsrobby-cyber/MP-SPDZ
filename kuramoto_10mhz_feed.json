@@ -3,7 +3,6 @@
         "system_strength_rho":  3035.9999999999995,
         "link_name":  "Bayswater Generator Link",
         "link_id":  "NSW-BAYSWATER",
-        "witness_hash":  "3a7cb57cf94fd60",
         "master_clock_hz":  10000000,
         "region":  "NSW",
         "psi_gamma_phase":  [
@@ -18,13 +17,12 @@
         "current_load_mw":  2640,
         "lunar_phase_rad":  4.2955347343561154,
         "capacity_mw":  2640,
-        "timestamp":  "2026-08-03 04:31:48"
+        "timestamp":  "2026-08-03 04:58:24"
     },
     {
         "system_strength_rho":  3311.9999999999995,
         "link_name":  "Eraring Generator Link",
         "link_id":  "NSW-ERARING",
-        "witness_hash":  "3a7cb57cf94fd60",
         "master_clock_hz":  10000000,
         "region":  "NSW",
         "psi_gamma_phase":  null,
@@ -32,13 +30,12 @@
         "current_load_mw":  2880,
         "lunar_phase_rad":  4.2955347343561154,
         "capacity_mw":  2880,
-        "timestamp":  "2026-08-03 04:31:48"
+        "timestamp":  "2026-08-03 04:58:24"
     },
     {
         "system_strength_rho":  982.09999999999991,
         "link_name":  "Muja Substation Link",
         "link_id":  "WA-MUJA",
-        "witness_hash":  "3a7cb57cf94fd60",
         "master_clock_hz":  10000000,
         "region":  "WA",
         "psi_gamma_phase":  null,
@@ -46,13 +43,12 @@
         "current_load_mw":  854,
         "lunar_phase_rad":  4.2955347343561154,
         "capacity_mw":  854,
-        "timestamp":  "2026-08-03 04:31:48"
+        "timestamp":  "2026-08-03 04:58:24"
     },
     {
         "system_strength_rho":  402.49999999999994,
         "link_name":  "Karratha Interconnector",
         "link_id":  "WA-KARRATHA",
-        "witness_hash":  "3a7cb57cf94fd60",
         "master_clock_hz":  10000000,
         "region":  "WA",
         "psi_gamma_phase":  null,
@@ -60,13 +56,12 @@
         "current_load_mw":  350,
         "lunar_phase_rad":  4.2955347343561154,
         "capacity_mw":  350,
-        "timestamp":  "2026-08-03 04:31:48"
+        "timestamp":  "2026-08-03 04:58:24"
     },
     {
         "system_strength_rho":  356.5,
         "link_name":  "Channel Island Terminal",
         "link_id":  "NT-CHANNELIS",
-        "witness_hash":  "3a7cb57cf94fd60",
         "master_clock_hz":  10000000,
         "region":  "NT",
         "psi_gamma_phase":  null,
@@ -74,13 +69,12 @@
         "current_load_mw":  310,
         "lunar_phase_rad":  4.2955347343561154,
         "capacity_mw":  310,
-        "timestamp":  "2026-08-03 04:31:48"
+        "timestamp":  "2026-08-03 04:58:24"
     },
     {
         "system_strength_rho":  126.49999999999999,
         "link_name":  "Ron Goodin Terminal Link",
         "link_id":  "NT-ALICE_GEN",
-        "witness_hash":  "3a7cb57cf94fd60",
         "master_clock_hz":  10000000,
         "region":  "NT",
         "psi_gamma_phase":  null,
@@ -88,6 +82,6 @@
         "current_load_mw":  110,
         "lunar_phase_rad":  4.2955347343561154,
         "capacity_mw":  110,
-        "timestamp":  "2026-08-03 04:31:48"
+        "timestamp":  "2026-08-03 04:58:24"
     }
 ]
