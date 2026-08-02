@@ -1,0 +1,13 @@
+{
+  "roots": {
+    "v3": "contribution",
+    "v4": "robdoe",
+    "v7": "recycles",
+    "v8": "auxiliary",
+    "v9": "witness",
+    "v10": "satellite",
+    "v11": "symbolic"
+  },
+  "authority": "Robdoe",
+  "engine_version": "12.0.1"
+}
