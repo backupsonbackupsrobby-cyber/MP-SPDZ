@@ -1,1 +1,12 @@
-﻿
+﻿{
+    "displacement_matrix":  null,
+    "timestamp":  "2026-08-03 05:52:18.945",
+    "nemosis_live":  {
+                         "raw_output":  {
+
+                                        },
+                         "timestamp":  "2026-08-03 05:52:18.608",
+                         "system_identity":  "NEMOSIS-Live-Grid"
+                     },
+    "system_identity":  "Robadoto-NEMOSIS-Grid-Composite"
+}
