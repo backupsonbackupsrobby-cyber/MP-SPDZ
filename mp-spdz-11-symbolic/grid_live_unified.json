@@ -1,0 +1,58 @@
+﻿{
+    "displacement_matrix":  [
+                                {
+                                    "timestamp":  "2026-08-03 06:08:20.864",
+                                    "displacement_s":  63921334100.815536,
+                                    "velocity_v":  0.00061355774738525875,
+                                    "clock_dt":  1E-07,
+                                    "time_t":  63921334100.815536,
+                                    "node_id":  "NSW-BAYSWATER"
+                                },
+                                {
+                                    "timestamp":  "2026-08-03 06:08:20.864",
+                                    "displacement_s":  63921334100.815536,
+                                    "velocity_v":  -0.000590669315117723,
+                                    "clock_dt":  1E-07,
+                                    "time_t":  63921334100.815536,
+                                    "node_id":  "WA-MUJA"
+                                },
+                                {
+                                    "timestamp":  "2026-08-03 06:08:20.864",
+                                    "displacement_s":  63921334100.815536,
+                                    "velocity_v":  0.00067186402979859338,
+                                    "clock_dt":  1E-07,
+                                    "time_t":  63921334100.815536,
+                                    "node_id":  "NT-CHANNELIS"
+                                }
+                            ],
+    "ehf_resonance":  [
+                          {
+                              "frequency":  0.3,
+                              "energy":  3000000,
+                              "biomarker":  "performance"
+                          },
+                          {
+                              "frequency":  0.1,
+                              "energy":  1000000,
+                              "biomarker":  "hrv"
+                          },
+                          {
+                              "frequency":  1.2,
+                              "energy":  12000000,
+                              "biomarker":  "heart_rate"
+                          },
+                          {
+                              "frequency":  0.0001,
+                              "energy":  1000,
+                              "biomarker":  "temp"
+                          },
+                          {
+                              "frequency":  0.15,
+                              "energy":  1500000,
+                              "biomarker":  "stress"
+                          }
+                      ],
+    "timestamp":  "2026-08-03 06:08:21.024",
+    "nemosis_live":  "[SKIP] No script at C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\nemosis_live_pull.py",
+    "system_identity":  "Robadoto-Clean-Orchestrator"
+}

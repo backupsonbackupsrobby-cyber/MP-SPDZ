@@ -1,0 +1,9 @@
+{
+    "com_interface": "COM6",
+    "alignment_key": "GTA1111",
+    "geometric_ratio": 3600,
+    "raw_signal_vector": "0x4D696E74656457616C6C65744672657175656E6379",
+    "calculated_arcsecond_index": 44,
+    "assigned_bft_consensus_node": 2,
+    "integrity_status": "LOCKED"
+}

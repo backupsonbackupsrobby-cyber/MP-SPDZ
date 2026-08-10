@@ -1,0 +1,7 @@
+{
+    "engine": "EVM-Locomotion",
+    "gas_strategy": "fluid-adaptive",
+    "state_transition": "always-forward",
+    "forced_checks": false,
+    "status": "synchronized"
+}

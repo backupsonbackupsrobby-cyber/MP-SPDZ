@@ -1,0 +1,29 @@
+﻿[
+    {
+        "system_identity":  "Robadoto-Displacement-Matrix",
+        "displacement_s":  63921334354.749237,
+        "velocity_v":  -0.00067383171137135088,
+        "clock_dt":  1E-07,
+        "time_t":  63921334354.749237,
+        "timestamp":  "2026-08-03 06:12:34.751",
+        "node_id":  "NSW-BAYSWATER"
+    },
+    {
+        "system_identity":  "Robadoto-Displacement-Matrix",
+        "displacement_s":  63921334354.749237,
+        "velocity_v":  0.00066116788315641133,
+        "clock_dt":  1E-07,
+        "time_t":  63921334354.749237,
+        "timestamp":  "2026-08-03 06:12:34.753",
+        "node_id":  "WA-MUJA"
+    },
+    {
+        "system_identity":  "Robadoto-Displacement-Matrix",
+        "displacement_s":  63921334354.749237,
+        "velocity_v":  0.00099753305315856489,
+        "clock_dt":  1E-07,
+        "time_t":  63921334354.749237,
+        "timestamp":  "2026-08-03 06:12:34.753",
+        "node_id":  "NT-CHANNELIS"
+    }
+]

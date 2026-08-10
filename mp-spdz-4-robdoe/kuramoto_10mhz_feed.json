@@ -1,0 +1,169 @@
+﻿[
+    {
+        "system_strength_rho":  3035.9999999999995,
+        "link_name":  "Bayswater Generator Link",
+        "link_id":  "NSW-BAYSWATER",
+        "master_clock_hz":  10000000,
+        "region":  "NSW",
+        "psi_gamma_phase":  [
+                                2.3080238132659621,
+                                2.7072146290750463,
+                                3.0560471288348277,
+                                0.23141210477839136,
+                                1.2288162079810603,
+                                1.6336435835550247
+                            ],
+        "omega_frequency":  -152.50602876198579,
+        "current_load_mw":  2640,
+        "lunar_phase_rad":  4.2955347343561154,
+        "capacity_mw":  2640,
+        "timestamp":  "2026-08-03 04:58:24"
+    },
+    {
+        "system_strength_rho":  3311.9999999999995,
+        "link_name":  "Eraring Generator Link",
+        "link_id":  "NSW-ERARING",
+        "master_clock_hz":  10000000,
+        "region":  "NSW",
+        "psi_gamma_phase":  null,
+        "omega_frequency":  -49.752285920224075,
+        "current_load_mw":  2880,
+        "lunar_phase_rad":  4.2955347343561154,
+        "capacity_mw":  2880,
+        "timestamp":  "2026-08-03 04:58:24"
+    },
+    {
+        "system_strength_rho":  982.09999999999991,
+        "link_name":  "Muja Substation Link",
+        "link_id":  "WA-MUJA",
+        "master_clock_hz":  10000000,
+        "region":  "WA",
+        "psi_gamma_phase":  null,
+        "omega_frequency":  134.77606462753423,
+        "current_load_mw":  854,
+        "lunar_phase_rad":  4.2955347343561154,
+        "capacity_mw":  854,
+        "timestamp":  "2026-08-03 04:58:24"
+    },
+    {
+        "system_strength_rho":  402.49999999999994,
+        "link_name":  "Karratha Interconnector",
+        "link_id":  "WA-KARRATHA",
+        "master_clock_hz":  10000000,
+        "region":  "WA",
+        "psi_gamma_phase":  null,
+        "omega_frequency":  240.78316289817207,
+        "current_load_mw":  350,
+        "lunar_phase_rad":  4.2955347343561154,
+        "capacity_mw":  350,
+        "timestamp":  "2026-08-03 04:58:24"
+    },
+    {
+        "system_strength_rho":  356.5,
+        "link_name":  "Channel Island Terminal",
+        "link_id":  "NT-CHANNELIS",
+        "master_clock_hz":  10000000,
+        "region":  "NT",
+        "psi_gamma_phase":  null,
+        "omega_frequency":  -120.69878450306879,
+        "current_load_mw":  310,
+        "lunar_phase_rad":  4.2955347343561154,
+        "capacity_mw":  310,
+        "timestamp":  "2026-08-03 04:58:24"
+    },
+    {
+        "system_strength_rho":  126.49999999999999,
+        "link_name":  "Ron Goodin Terminal Link",
+        "link_id":  "NT-ALICE_GEN",
+        "master_clock_hz":  10000000,
+        "region":  "NT",
+        "psi_gamma_phase":  null,
+        "omega_frequency":  -1.2308048436526995,
+        "current_load_mw":  110,
+        "lunar_phase_rad":  4.2955347343561154,
+        "capacity_mw":  110,
+        "timestamp":  "2026-08-03 04:58:24"
+    },
+    {
+        "system_identity":  "Robadoto-Kuramoto",
+        "link_id":  "NSW-BAYSWATER",
+        "region":  "NSW",
+        "psi_gamma_phase":  [
+                                0.92931514966967743,
+                                4.7485979526200506,
+                                4.865993298593196,
+                                2.0358684072369004,
+                                5.8213962124431671,
+                                2.5627569944162087
+                            ],
+        "timestamp":  "2026-08-03 05:08:22",
+        "omega_frequency":  [
+                                0.92931514966967743,
+                                4.7485979526200506,
+                                4.865993298593196,
+                                2.0358684072369004,
+                                5.8213962124431671,
+                                2.5627569944162087
+                            ],
+        "master_clock_hz":  10000000
+    },
+    {
+        "system_identity":  "Robadoto-Kuramoto",
+        "link_id":  "NSW-ERARING",
+        "region":  "NSW",
+        "psi_gamma_phase":  [
+                                0.0012507308673923995,
+                                0.0083807399692103456,
+                                0.00814894816599359,
+                                0.0026655216271748421,
+                                0.0050514704828349974,
+                                0.004502754266871572
+                            ],
+        "timestamp":  "2026-08-03 05:08:22",
+        "omega_frequency":  [
+                                0.0012507308673923995,
+                                0.0083807399692103456,
+                                0.00814894816599359,
+                                0.0026655216271748421,
+                                0.0050514704828349974,
+                                0.004502754266871572
+                            ],
+        "master_clock_hz":  10000000
+    },
+    {
+        "system_identity":  "Robadoto-Kuramoto",
+        "link_id":  "WA-MUJA",
+        "region":  "WA",
+        "psi_gamma_phase":  null,
+        "timestamp":  "2026-08-03 05:08:22",
+        "omega_frequency":  null,
+        "master_clock_hz":  10000000
+    },
+    {
+        "system_identity":  "Robadoto-Kuramoto",
+        "link_id":  "WA-KARRATHA",
+        "region":  "WA",
+        "psi_gamma_phase":  null,
+        "timestamp":  "2026-08-03 05:08:22",
+        "omega_frequency":  null,
+        "master_clock_hz":  10000000
+    },
+    {
+        "system_identity":  "Robadoto-Kuramoto",
+        "link_id":  "NT-CHANNELIS",
+        "region":  "NT",
+        "psi_gamma_phase":  null,
+        "timestamp":  "2026-08-03 05:08:22",
+        "omega_frequency":  null,
+        "master_clock_hz":  10000000
+    },
+    {
+        "system_identity":  "Robadoto-Kuramoto",
+        "link_id":  "NT-ALICE_GEN",
+        "region":  "NT",
+        "psi_gamma_phase":  null,
+        "timestamp":  "2026-08-03 05:08:22",
+        "omega_frequency":  null,
+        "master_clock_hz":  10000000
+    }
+]
