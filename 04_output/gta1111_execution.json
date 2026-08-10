@@ -2,9 +2,11 @@
     "orchestrator": "openclaw-RobDoing",
     "status": "COHERENT_HARMONIC_FORTIFIED",
     "compliance": "AS/NZS_ISO_80000",
+    "nem_grid_monitored": true,
+    "transmission_anchor": "Hallett-to-Bundey 275kV",
+    "calculated_compensation_mw": 9.3,
     "bft_active_nodes": 14,
     "assigned_node_id": 2,
-    "spatial_arc_index": 44,
     "defense_perimeter": "ACTIVE_ZERO_TRUST",
     "generated_system_directive": "Get-NetTCPConnection -LocalPort 11434,12434,22"
 }
